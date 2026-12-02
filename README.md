@@ -82,8 +82,8 @@ git clone https://github.com/parkpro5/vibe-prompt-architect.git ~/.hermes/skills
 Windows(PowerShell):
 
 ```powershell
-New-Item -ItemType Directory -Force "$HOME\.hermes\skills" | Out-Null
-git clone https://github.com/parkpro5/vibe-prompt-architect.git "$HOME\.hermes\skills\vibe-prompt-architect"
+New-Item -ItemType Directory -Force "$HOME\AppData\Local\skills" | Out-Null
+git clone https://github.com/parkpro5/vibe-prompt-architect.git "$HOME\AppData\Local\skills\vibe-prompt-architect"
 ```
 
 설치 후 경로가 `skills/vibe-prompt-architect/SKILL.md`인지 확인하세요. (폴더가 한 번 더 중첩되면 인식되지 않을 수 있습니다.)
