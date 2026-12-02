@@ -65,9 +65,9 @@ Hermes Agent는 스킬 폴더 안의 `SKILL.md`를 읽어 스킬을 인식합니
 
 | OS | 스킬 폴더 위치 |
 |---|---|
-| Windows | `C:\Users\<사용자명>\AppData\Local\skills\` |
+| Windows | `C:\Users\<사용자명>\AppData\Local\hermes\skills\` |
 | macOS/Linux | `~/.hermes/skills/` |
-
+ * 주의: 서울과기대용 커스텀 빌드된 hermes인 경우 hermes 가 아닌 hermes-ainex 이다
 > 앱 버전이나 설정에 따라 스킬 폴더 위치가 다를 수 있습니다. 보이지 않으면 Hermes 설정에서 스킬 디렉터리 경로를 확인하세요.
 
 **1) 설치**
@@ -83,7 +83,7 @@ Windows(PowerShell):
 
 ```powershell
 New-Item -ItemType Directory -Force "$HOME\AppData\Local\skills" | Out-Null
-git clone https://github.com/parkpro5/vibe-prompt-architect.git "$HOME\AppData\Local\skills\vibe-prompt-architect"
+git clone https://github.com/parkpro5/vibe-prompt-architect.git "$HOME\AppData\Local\hermes\skills\vibe-prompt-architect"
 ```
 
 설치 후 경로가 `skills/vibe-prompt-architect/SKILL.md`인지 확인하세요. (폴더가 한 번 더 중첩되면 인식되지 않을 수 있습니다.)
@@ -101,11 +101,11 @@ Git이 없다면 저장소 페이지에서 **Code → Download ZIP**으로 내�
 **3) 업데이트**
 
 ```bash
-cd ~/AppData/Loca/skills/vibe-prompt-architect
+cd ~/AppData/Local/hermes/skills/vibe-prompt-architect
 git pull
 ```
 
-Windows(PowerShell)는 `cd "$HOME\AppData\Local\skills\vibe-prompt-architect"` 후 `git pull`을 실행합니다.
+Windows(PowerShell)는 `cd "$HOME\AppData\Local\hermes\skills\vibe-prompt-architect"` 후 `git pull`을 실행합니다.
 
 ## 사용 방법
 
