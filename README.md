@@ -60,7 +60,7 @@ Copy-Item -Recurse .\vibe-prompt-architect\vibe-prompt-architect "$HOME\.claude\
 > claude.ai에 업로드한 스킬은 Claude 계정으로 로그인한 Claude Code와 자동 동기화됩니다(시작 시와 약 10분마다). 이 경우 Claude Code에 따로 복사하지 않아도 됩니다.
 
 ### 방법 3. Hermes Agent Desktop
-
+**설치 방법1**
 Hermes Agent는 스킬 폴더 안의 `SKILL.md`를 읽어 스킬을 인식합니다. 저장소를 Hermes 스킬 폴더 안에 `vibe-prompt-architect`라는 이름으로 내려받으면 됩니다.
 
 | OS | 스킬 폴더 위치 |
@@ -70,7 +70,7 @@ Hermes Agent는 스킬 폴더 안의 `SKILL.md`를 읽어 스킬을 인식합니
  * 주의: 서울과기대용 커스텀 빌드된 hermes인 경우 hermes 가 아닌 hermes-ainex 이다
 > 앱 버전이나 설정에 따라 스킬 폴더 위치가 다를 수 있습니다. 보이지 않으면 Hermes 설정에서 스킬 디렉터리 경로를 확인하세요.
 
-**1) 설치**
+**설치방법2**
 
 macOS/Linux:
 
@@ -90,7 +90,7 @@ git clone https://github.com/parkpro5/vibe-prompt-architect.git "$HOME\AppData\L
 
 Git이 없다면 저장소 페이지에서 **Code → Download ZIP**으로 내려받아 압축을 풀고, `SKILL.md`가 바로 보이는 폴더를 `vibe-prompt-architect` 이름으로 스킬 폴더에 복사하세요.
 
-**2) 적용 및 확인**
+**적용 및 확인**
 
 1. Hermes Agent Desktop을 완전히 종료한 뒤 다시 실행합니다.
 2. 스킬 목록에 `vibe-prompt-architect`가 보이는지 확인합니다.
@@ -98,7 +98,7 @@ Git이 없다면 저장소 페이지에서 **Code → Download ZIP**으로 내�
 
    > "스무고개로 아이디어 구체화해서 바이브코딩 지침서 만들어줘"
 
-**3) 업데이트**
+**업데이트/재설치 방법**
 
 ```bash
 cd ~/AppData/Local/hermes/skills/vibe-prompt-architect
