@@ -65,7 +65,7 @@ Hermes Agent는 스킬 폴더 안의 `SKILL.md`를 읽어 스킬을 인식합니
 
 | OS | 스킬 폴더 위치 |
 |---|---|
-| Windows | `C:\Users\<사용자명>\AppData\Loca\skills\` |
+| Windows | `C:\Users\<사용자명>\AppData\Local\skills\` |
 | macOS/Linux | `~/.hermes/skills/` |
 
 > 앱 버전이나 설정에 따라 스킬 폴더 위치가 다를 수 있습니다. 보이지 않으면 Hermes 설정에서 스킬 디렉터리 경로를 확인하세요.
@@ -105,7 +105,7 @@ cd ~/AppData/Loca/skills/vibe-prompt-architect
 git pull
 ```
 
-Windows(PowerShell)는 `cd "$HOME\AppData\Loca\skills\vibe-prompt-architect"` 후 `git pull`을 실행합니다.
+Windows(PowerShell)는 `cd "$HOME\AppData\Local\skills\vibe-prompt-architect"` 후 `git pull`을 실행합니다.
 
 ## 사용 방법
 
