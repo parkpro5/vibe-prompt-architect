@@ -65,7 +65,7 @@ Hermes Agent는 스킬 폴더 안의 `SKILL.md`를 읽어 스킬을 인식합니
 
 | OS | 스킬 폴더 위치 |
 |---|---|
-| Windows | `C:\Users\<사용자명>\AppData\Local\hermes\skills\` |
+| Windows | `C:\Users\<사용자명>\AppData\Local\hermes\skills\`  `C:\Users\<사용자명>\AppData\Local\hermes-ainex\skills\`|
 | macOS/Linux | `~/.hermes/skills/` |
  * 주의: 서울과기대용 커스텀 빌드된 hermes인 경우 hermes 가 아닌 hermes-ainex 이다
 > 앱 버전이나 설정에 따라 스킬 폴더 위치가 다를 수 있습니다. 보이지 않으면 Hermes 설정에서 스킬 디렉터리 경로를 확인하세요.
